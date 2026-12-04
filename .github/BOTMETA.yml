@@ -769,6 +769,8 @@ files:
     ignore: dj-wasabi
   $modules/gitlab_branch.py:
     maintainers: paytroff
+  $modules/gitlab_cluster_agent.py:
+    maintainers: $team_gitlab
   $modules/gitlab_group_access_token.py:
     maintainers: pixslx
   $modules/gitlab_instance_variable.py:
